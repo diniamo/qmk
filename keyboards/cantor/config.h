@@ -7,18 +7,10 @@
 #define SERIAL_USART_TX_PIN B6     // USART TX pin
 #define SERIAL_USART_RX_PIN B7     // USART RX pin
 
-/*
- * Feature disable options
- *  These options are also useful to firmware size reduction.
- */
+#define LAYER_STATE_8BIT
 
-/* disable debug print */
-//#define NO_DEBUG
+#define HOLD_ON_OTHER_KEY_PRESS_PER_KEY
 
-/* disable print */
-//#define NO_PRINT
-
-/* disable action features */
 //#define NO_ACTION_LAYER
 //#define NO_ACTION_TAPPING
 //#define NO_ACTION_ONESHOT
